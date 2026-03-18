@@ -1,0 +1,93 @@
+<!-- ADD THIS BELOW <body> START -->
+
+<!-- Affiliate Disclosure -->
+<div style="background:#fff3cd;padding:10px;text-align:center;font-size:14px;">
+This website contains affiliate links. We may earn a commission at no extra cost to you.
+</div>
+
+
+<!-- COMPARISON TABLE -->
+<section style="padding:50px 20px;max-width:1000px;margin:auto;">
+<h2 style="text-align:center;">Top Fitness Gear Comparison</h2>
+
+<table border="1" cellpadding="10" style="width:100%;border-collapse:collapse;text-align:center;">
+<tr>
+<th>Product</th>
+<th>Price</th>
+<th>Rating</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>Adjustable Dumbbells</td>
+<td>$149</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td><a href="https://amazon.com/adjustable-dumbbells?tag=yourid-20" target="_blank">Buy Now</a></td>
+</tr>
+
+<tr>
+<td>Foldable Treadmill</td>
+<td>$299</td>
+<td>⭐⭐⭐⭐</td>
+<td><a href="https://amazon.com/foldable-treadmill?tag=yourid-20" target="_blank">Buy Now</a></td>
+</tr>
+
+<tr>
+<td>Resistance Bands</td>
+<td>$29</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td><a href="https://amazon.com/resistance-bands?tag=yourid-20" target="_blank">Buy Now</a></td>
+</tr>
+
+</table>
+</section>
+
+
+<!-- PRODUCT REVIEW SECTION -->
+<section style="padding:50px 20px;max-width:1000px;margin:auto;">
+<h2>Detailed Review: Adjustable Dumbbells</h2>
+
+<p>Adjustable dumbbells are perfect for home workouts. They save space and allow multiple weight options.</p>
+
+<h4>Pros:</h4>
+<ul>
+<li>Space-saving design</li>
+<li>Multiple weight settings</li>
+<li>Durable build quality</li>
+</ul>
+
+<h4>Cons:</h4>
+<ul>
+<li>Higher price than fixed dumbbells</li>
+<li>Adjustment takes time</li>
+</ul>
+
+<a href="https://amazon.com/adjustable-dumbbells?tag=yourid-20" 
+style="background:#ff6b6b;color:white;padding:10px 20px;border-radius:20px;text-decoration:none;">
+Check Price on Amazon
+</a>
+</section>
+
+
+<!-- EXIT POPUP -->
+<div id="popup" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);justify-content:center;align-items:center;">
+<div style="background:white;padding:30px;border-radius:10px;text-align:center;">
+<h2>Wait! Get 20% OFF 💪</h2>
+<p>Click below to grab the best fitness deals now!</p>
+<a href="https://amazon.com?tag=yourid-20" style="background:red;color:white;padding:10px 20px;text-decoration:none;border-radius:5px;">Get Deal</a>
+<br><br>
+<button onclick="closePopup()">Close</button>
+</div>
+</div>
+
+
+<script>
+function closePopup(){
+document.getElementById("popup").style.display="none";
+}
+
+// Show popup after 10 seconds
+setTimeout(function(){
+document.getElementById("popup").style.display="flex";
+},10000);
+</script>
